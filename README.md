@@ -2,6 +2,14 @@
 
 Live text statistics with word frequency, reading time and a character limit meter.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Live counts for words, characters, characters without spaces, sentences and paragraphs
